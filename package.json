@@ -1,0 +1,43 @@
+{
+  "name": "my-component-project",
+  "version": "1.0.0",
+  "description": "Простой проект с компонентами",
+  "main": "gulpfile.js",
+  "type": "module",
+  "scripts": {
+    "start": "cross-env PORT=3100 NODE_ENV=production gulp",
+    "dev": "cross-env NODE_ENV=development gulp",
+    "build": "cross-env NODE_ENV=production gulp build",
+    "clean": "gulp clean"
+  },
+  "dependencies": {
+    "@babel/runtime": "^7.28.4",
+    "marked": "^17.0.1",
+    "uuid": "^13.0.0"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.28.5",
+    "@babel/plugin-transform-runtime": "^7.28.5",
+    "@babel/preset-env": "^7.28.5",
+    "babel-loader": "^10.0.0",
+    "browser-sync": "^3.0.4",
+    "cross-env": "^10.1.0",
+    "del": "^8.0.1",
+    "gulp": "^5.0.1",
+    "gulp-autoprefixer": "^10.0.0",
+    "gulp-babel": "^8.0.0",
+    "gulp-changed": "^5.0.4",
+    "gulp-clean-css": "^4.3.0",
+    "gulp-cli": "^3.1.0",
+    "gulp-concat": "^2.6.1",
+    "gulp-file-include": "^2.3.0",
+    "gulp-if": "^3.0.0",
+    "gulp-newer": "^1.4.0",
+    "gulp-rename": "^2.1.0",
+    "gulp-sass": "^6.0.1",
+    "gulp-sourcemaps": "^2.6.5",
+    "sass": "^1.94.2",
+    "webpack": "^5.103.0",
+    "webpack-stream": "^7.0.0"
+  }
+}

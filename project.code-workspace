@@ -1,0 +1,35 @@
+{
+  "folders": [
+    // {
+    //   "name": "project",
+    //   "path": "./",
+    // },
+    {
+      "name": "static",
+      "path": "./static",
+    },
+    {
+      "name": "src",
+      "path": "./src"
+    },
+    {
+      "name": "root",
+      "path": ".",
+    }
+  ],
+  "settings": {
+    "editor.tabSize": 2,
+    "files.exclude": {
+      "src": true,
+      "static": true,
+      // "mongo-init.js": true,
+      "dist": true,
+      // "data": true,
+      "**/.git": true,
+      "**/.DS_Store": true,
+      "**/node_modules": true,
+      "**/*-lock.json": true,
+      "**/.next": true
+    },
+  }
+}
